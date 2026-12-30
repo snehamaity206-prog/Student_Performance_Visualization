@@ -1,0 +1,61 @@
+﻿Student ID,Student Name,Gender,Course,Marks,Rating,Percentage,Grade,City
+S001,Arjun Patel,Female,python data analytics,408,1.8,81.6,A,Bhubaneswar
+S002,Riya Das, male ,Power BI,418,6.6,83.6,A,Kolkata
+S003,Karan Gupta,Male,web development,268,2.6,53.6,D,Hyderabad
+S004,Dev Kumar,Male,advanced excel,352,2.7,70.4,B,Delhi
+S005,Rahul Verma,,SQL Database,332,3.1,66.4,C,Bhubaneswar
+S006,Diya Gupta,M,Python Data Analytics,342,1.7,68.4,C,Mumbai
+S007,Amit Das,, Power BI ,382,1.9,76.4,B,Chennai
+S008,Dev Patel,Female,Web Development,471,7.5,94.2,A+,Puri
+S009,Rohan Bose,Female,Advanced Excel,442,3.2,88.4,A,kolkata 
+S010,Diya Singh,F, SQL Database ,316,4.4,63.2,C,Puri
+S011,Rohan Gupta,Male,python data analytics,416,,83.2,A,Cuttack
+S012,Riya Patel,F,Power BI,363,3.8,72.6,B,Puri
+S013,Vikram Mishra,M,Web Development,455,1.2,91,A+,Puri
+S014,Vikram Patel,female, ,478,8.1,95.6,A+,Mumbai
+S015,Sneha Nayak,, SQL Database ,281,3,56.2,D,Chennai
+S016,Amit Sahoo,Female,python data analytics,354,7.7,70.8,B,Hyderabad
+S017,Ananya Bose,Female,power bi,371,1.7,74.2,B,Cuttack
+S018,Nisha Das, male ,Web Developement,447,6.1,,A,Chennai
+S019,Riya Bose,Male,Advanced Excel,364,5,72.8,B,Hyderabad
+S020,Vikram Das,M,SQL,437,3,87.4,A,Cuttack
+S021,Arjun Roy,Male,Python Data Analytics,361,1,72.2,B,Ranchi
+S022,Nisha Patel,Male, Power BI ,460,5.8,92,A+,Cuttack
+S023,,Male, Web Development ,383,8.2,76.6,B,Mumbai
+S024,Diya Panda,M,advanced excel,249,1.8,49.8,D,Kolkata
+S025,Rohan Das,female,SQL Database,306,7.6,61.2,C,Hyderabad
+S026,Pooja Roy,Male, Python Data Analytics ,441,1.9,88.2,A,Hyderabad
+S027,Rahul Panda,,power bi,468,5.5,93.6,,Ranchi
+S028,Diya Reddy,,Web Developement,347,8.5,69.4,C,Bhubaneswar
+S029,Vikram Sharma,,advanced excel,308,2.7,61.6,C,Chennai
+S030,Ananya Patel,Female,SQL Database,301,1.1,60.2,C,Patna
+S031,Arjun Jena,,python data analytics,263,4.9,52.6,D,Hyderabad
+S032,Dev Gupta,female,power bi,278,6.4,55.6,D,Mumbai
+S033,Ishita Das, male , Web Development ,451,4.1,90.2,A+,Delhi
+S034,Ananya Jena,Female,Advanced Excel,350,4.5,70,B,Delhi
+S035,Ishita Patel,Female,sql database,431,3.5,86.2,A,Hyderabad
+S036,Priya Kumar,female,python data analytics,359,2.1,71.8,B,
+S037,Riya Das,Male,Power BI,358,7.1,71.6,B,Bhubaneswar
+S038,Sneha Singh, male ,Web Developement,482,6.7,96.4,A+,Mumbai
+S039,Ananya Singh, male ,Advanced Excel,299,,59.8,D,Delhi
+S040,Sahil Kumar, male ,SQL,312,7.9,62.4,C,Cuttack
+S041,Ananya Gupta,,Python Data Analytics,293,3.2,58.6,D,Patna
+S042,Pooja Roy,,Power-BI,259,1.4,51.8,D,Kolkata
+S043,Priya Das,Female,web development,490,4.8,98,A+,Delhi
+S044,Dev Patel,Male,Advanced Excel,275,8.1,55,D,Delhi
+S045,Karan Sahoo,M,sql database,413,5.4,82.6,A,Patna
+S046,Aditya Jena,M,Python Data Analytcs,306,3,61.2,C,Patna
+S047,Rohan Sharma,female,Power BI,482,6.6,96.4,A+,Bhubaneswar
+S048,Arjun Singh,F,Web Development,382,2.6,76.4,B,Puri
+S049,Sahil Bose,, Advanced Excel ,339,3.1,67.8,C,Chennai
+S050,Aarav Jena,, SQL Database ,451,5.9,90.2,A+,Bhubaneswar
+S051,Arjun Das,Female,python data analytics,485,7.6,97,A+,Ranchi
+S052,Vikram Patel,M,PowerBI,317,5.5,63.4,C,Ranchi
+S053,Ananya Das, male , Web Development ,476,7.8,,A+,Kolkata
+S054,Aditya Jena,M,advanced excel,245,3.5,49,D,Mumbai
+S055,Riya Sharma,Female,SQL Database,386,6.3,77.2,B,Cuttack
+S056,Diya Gupta,,python data analytics,384,1.3,76.8,,Delhi
+S057,Diya Panda,Male, Power BI ,277,1.3,55.4,D,Puri
+S058,Ishita Sahoo,,Web Developement,419,2.9,83.8,A,Chennai
+S059,Sneha Bose,Male,advanced excel,436,2.2,87.2,A,Delhi
+S060,Vikram Verma, male ,sql database,251,2.3,50.2,D,Ranchi
